@@ -3,6 +3,7 @@ layout: default
 parent: Overlays
 nav_order: 5
 title: 'Example: add params selectively'
+description: 'Use an OpenAPI Overlay to add filter parameters to selected operations.'
 has_toc: false
 ---
 

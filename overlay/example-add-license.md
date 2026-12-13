@@ -3,6 +3,7 @@ layout: default
 parent: Overlays
 nav_order: 2
 title: 'Example: add a license'
+description: 'Use an OpenAPI Overlay to add or update license metadata.'
 has_toc: false
 ---
 
