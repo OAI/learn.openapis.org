@@ -12,6 +12,13 @@ footer_content: "\xA9 2026 OpenAPI Initiative. <a rel=\"license\" href=\"http://
   \ maintained in <a href=\"https://github.com/OAI/learn.openapis.org/\">https://github.com/OAI/learn.openapis.org/</a>."
 color_scheme: oai
 highlighter: rouge
+# The deprecated Sass syntax is in the just-the-docs theme, not in this repository
+sass:
+  quiet_deps: true
+  silence_deprecations:
+    - import
+    - global-builtin
+    - color-functions
 plugins:
   - jekyll-sitemap
   - jekyll-remote-theme
