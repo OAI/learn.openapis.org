@@ -3,6 +3,7 @@ layout: default
 parent: Overlays
 nav_order: 6
 title: 'Example: copy a schema'
+description: 'Use an OpenAPI Overlay to duplicate a schema component.'
 has_toc: false
 ---
 

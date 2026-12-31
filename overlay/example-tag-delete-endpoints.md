@@ -3,6 +3,7 @@ layout: default
 parent: Overlays
 nav_order: 3
 title: 'Example: tag DELETE operations'
+description: 'Use an OpenAPI Overlay to tag operations that use the DELETE method.'
 has_toc: false
 ---
 
